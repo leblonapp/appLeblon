@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "898283923055",
+    "project_id": "leblon-app-build-h0vzr3",
+    "storage_bucket": "leblon-app-build-h0vzr3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898283923055:android:72501f15773e3f257e0f9a",
+        "android_client_info": {
+          "package_name": "com.adrian.leblonapp1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "898283923055-kvh0vv73d166bmo1smsp197nc6h49qii.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.adrian.leblonapp1",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "898283923055-dsflvarujbin99dpj8hhn2q8cd0dkdm9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNO0nFmVfTorh6i53WnwEcklABiC3GcWU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "898283923055-dsflvarujbin99dpj8hhn2q8cd0dkdm9.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "898283923055-2egdtk13858tmcmb655gphi5qvs92k2p.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.adrian.leblonapp1"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,17 @@
+export '/custom_code/functions/calc_totals.dart';
+export '/custom_code/functions/calc_end_time.dart';
+export '/custom_code/functions/generate_slots.dart';
+export '/custom_code/functions/max_booking_date.dart';
+export '/custom_code/functions/get_weekday_i_d.dart';
+export '/custom_code/functions/format_booked_slots.dart';
+export '/custom_code/functions/get_remaining_days.dart';
+export '/custom_code/functions/get_friend_name.dart';
+export '/custom_code/functions/returnuid1uid2.dart';
+export '/custom_code/functions/format_to_two_decimals.dart';
+export '/custom_code/functions/generate_default_pag_seguro.dart';
+export '/custom_code/functions/format_price.dart';
+export '/custom_code/functions/format_duration.dart';
+export '/custom_code/functions/format_single_duration.dart';
+export '/custom_code/functions/format_total_to_two_decimals.dart';
+export '/custom_code/functions/calculate_booking_totals.dart';
+export '/custom_code/functions/remove_service_from_cart.dart';
